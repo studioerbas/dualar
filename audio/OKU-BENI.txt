@@ -1,0 +1,7 @@
+Bu klasor ses dosyalari icindir.
+
+1) ses-indir.bat dosyasina cift tiklayin (Mac/Linux: ses-indir.sh). 385 mp3 dosyasi bu klasore iner.
+   Bir kez indirmek yeterli; sonra internet gerekmez. (Toplam boyut yaklasik 40-50 MB olabilir.)
+2) Isteginize bagli kendi kayitlarinizi su adlarla bu klasore koyun:
+   salat-i-tuncina.mp3, hatim-duasi.mp3
+   Sonra index.html icinde CUSTOM_AUDIO degerini true yapin.

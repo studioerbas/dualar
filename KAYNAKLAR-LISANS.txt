@@ -1,0 +1,26 @@
+KAYNAKLAR VE LISANSLAR
+
+Arapca metin (Sureler bolumu)
+  Medine mushafi (Hafs), "quran-text" veri seti (quran.ws) - CC BY 4.0
+  https://github.com/quran-ws/quran-text
+
+Yazi tipi (Sureler bolumu)
+  KFGQPC HAFS Uthmanic Script v3.0 - Kral Fahd Kur'an Basim Kompleksi
+  https://fonts.qurancomplex.gov.sa/
+  Yazi tipi degistirilmeden kullanilmistir.
+
+Turkce meal (Sureler bolumu)
+  "quran-json" veri seti (Risan Bagja Pradana) - CC BY-SA 4.0
+  https://github.com/risan/quran-json
+  Veri setinde meal, Tanzil.net uzerinden "Turkish Directorate of Religious Affairs (Diyanet Isleri Baskanligi)"
+  olarak belirtilmistir. Kaynakta bazi ayetler tek parca cevrildigi icin, ardisik ayetler tek satirda
+  gosterilir (ornek: 2-4).
+  Bu bolumdeki metin CC BY-SA 4.0 kapsamindadir: kullanirsaniz kaynagi belirtin ve ayni lisansla paylasin.
+
+Dualar bolumu
+  Arapca metinler ve mealler, sizin Hatim Duasi mecmuanizdan alinmistir.
+
+Ses
+  Misari Rasid el-Afasi tilaveti, everyayah.com (ayet ayet).
+
+Tasarim ve uygulama: StudioErbas

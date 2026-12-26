@@ -1,0 +1,46 @@
+DUA VE SURE MECMUASI (UYGULAMA) - StudioErbas
+
+BOLUMLER
+Dualar  : 21 peygamber duasi ve Hatim duasi (kendi metinleriniz)
+Sureler : Fatiha, Bakara 1-5, Al-i Imran 26-27, Ayetul Kursi, Hasr 20-24, Al-i Imran 189-200,
+          Yasin, Rahman ve Duha'dan Nas'a kadar 22 sure (toplam 30 bolum, 350 ayet)
+Ust cubuktaki "Dualar | Sureler" dugmeleriyle bolum degistirilir.
+
+ICINDEKILER
+index.html            Uygulamanin kendisi (metinler, Arapca yazi tipi ve logo icinde)
+manifest.webmanifest  Uygulama bilgileri (ad, simge, renk)
+sw.js                 Cevrimdisi calisma dosyasi
+assets/               Logo ve uygulama simgeleri
+audio/                Ses dosyalari (ses-indir.bat ile inen mp3'ler)
+KAYNAKLAR-LISANS.txt  Metin, meal, yazi tipi ve ses kaynaklari
+
+1) GITHUB'DA YAYINLAMA (uygulama olarak kurmak icin sart)
+   Uygulama kurulumu icin sayfa "https" ile acilmali. GitHub Pages bunu saglar.
+   a) github.com'da yeni bir repo acin (ornek: dua) ya da eskisini kullanin.
+   b) Bu klasorun ICINDEKI tum dosyalari yukleyin: index.html, manifest.webmanifest, sw.js,
+      .nojekyll, assets ve audio klasorleri, KAYNAKLAR-LISANS.txt.
+   c) Settings -> Pages -> Branch: main / (root) -> Save.
+   d) Adres: https://KULLANICIADI.github.io/REPO-ADI/
+
+2) TELEFONA / BILGISAYARA KURMA
+   Android (Chrome): Siteyi acin -> Fihrist menusu -> "Uygulamayi yukle".
+   iPhone/iPad (Safari): Paylas dugmesi -> "Ana Ekrana Ekle".
+   Windows/Mac (Chrome veya Edge): Adres cubugunun sag tarafindaki yukle simgesi.
+   ESKI SURUM KURULUYSA: bir kez internetle acin; yeni surum kendini gunceller
+   (olmazsa uygulamayi kapatip yeniden acin).
+
+3) SES  (toplam 385 dosya, yaklasik 40-50 MB)
+   - ses-indir.bat dosyasina bir kez cift tiklayin (Mac/Linux: ses-indir.sh). Dosyalar audio/ klasorune iner.
+   - audio klasorunu da GitHub'a yukleyin (GitHub'a tek seferde cok dosya yuklemek icin
+     "Add file -> Upload files" yerine GitHub Desktop veya "git push" kullanmak daha rahattir).
+   - Uygulamada Fihrist -> "Tum sesleri cevrimdisi kaydet" dugmesine bir kez basin; sesler telefona iner.
+   - Sure sayfalarinda bir ayete dokunursaniz ses o ayetten baslar. Calan ayet vurgulanir.
+   - Salat-i Tuncina ve Hatim Duasi icin hazir kayit yoktur. Kendi kayitlariniz varsa audio/ klasorune
+     salat-i-tuncina.mp3 ve hatim-duasi.mp3 adiyla koyun, sonra index.html icinde
+     "const CUSTOM_AUDIO = false;" satirini "true" yapin.
+
+4) YENI SURUM YAYINLAYINCA
+   sw.js dosyasinin basindaki VERSION = 'v2' degerini 'v3' yapin. Telefonlar kendini gunceller.
+
+NOT: index.html'e cift tiklayip dogrudan dosyadan acarsaniz uygulama calisir ama kurulum ve
+cevrimdisi kayit calismaz; bunlar icin siteyi https adresinden acin.
